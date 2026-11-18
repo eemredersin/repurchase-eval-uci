@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+hmmlearn
+lifetimes
+# optional: the GRU blocks (skipped when PyTorch is missing)
+# torch
